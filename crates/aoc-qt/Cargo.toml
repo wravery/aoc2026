@@ -1,0 +1,34 @@
+[package]
+name = "aoc-qt"
+
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+day_01.workspace = true
+day_02.workspace = true
+day_03.workspace = true
+day_04.workspace = true
+day_05.workspace = true
+day_06.workspace = true
+day_07.workspace = true
+day_08.workspace = true
+day_09.workspace = true
+day_10.workspace = true
+day_11.workspace = true
+day_12.workspace = true
+day_13.workspace = true
+day_14.workspace = true
+day_15.workspace = true
+day_16.workspace = true
+day_17.workspace = true
+day_18.workspace = true
+day_19.workspace = true
+day_20.workspace = true
+day_21.workspace = true
+day_22.workspace = true
+day_23.workspace = true
+day_24.workspace = true
+day_25.workspace = true
+puzzle.workspace = true
+qtbridge.workspace = true

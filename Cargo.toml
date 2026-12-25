@@ -1,0 +1,37 @@
+[workspace]
+resolver = "2"
+members = ["crates/*"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+
+[workspace.dependencies]
+day_01 = { version = "*", path = "crates/day_01" }
+day_02 = { version = "*", path = "crates/day_02" }
+day_03 = { version = "*", path = "crates/day_03" }
+day_04 = { version = "*", path = "crates/day_04" }
+day_05 = { version = "*", path = "crates/day_05" }
+day_06 = { version = "*", path = "crates/day_06" }
+day_07 = { version = "*", path = "crates/day_07" }
+day_08 = { version = "*", path = "crates/day_08" }
+day_09 = { version = "*", path = "crates/day_09" }
+day_10 = { version = "*", path = "crates/day_10" }
+day_11 = { version = "*", path = "crates/day_11" }
+day_12 = { version = "*", path = "crates/day_12" }
+day_13 = { version = "*", path = "crates/day_13" }
+day_14 = { version = "*", path = "crates/day_14" }
+day_15 = { version = "*", path = "crates/day_15" }
+day_16 = { version = "*", path = "crates/day_16" }
+day_17 = { version = "*", path = "crates/day_17" }
+day_18 = { version = "*", path = "crates/day_18" }
+day_19 = { version = "*", path = "crates/day_19" }
+day_20 = { version = "*", path = "crates/day_20" }
+day_21 = { version = "*", path = "crates/day_21" }
+day_22 = { version = "*", path = "crates/day_22" }
+day_23 = { version = "*", path = "crates/day_23" }
+day_24 = { version = "*", path = "crates/day_24" }
+day_25 = { version = "*", path = "crates/day_25" }
+puzzle = { version = "*", path = "crates/puzzle" }
+qtbridge = { version = "0.4", features = ["linkme", "serde_json"] }
+thiserror = "2"
